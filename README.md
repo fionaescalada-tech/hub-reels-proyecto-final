@@ -530,7 +530,7 @@ El flujo ya entiende el formato de WhatsApp Cloud API. Para conectarlo hacen fal
 | Salida en un canal real | Respuesta del webhook (WhatsApp simulado), fila en Hoja 1 y fila en Escalados |
 | ROI y límites del ROI | Sección 2 |
 | System Prompt completo en el README | Sección 8 |
-| Capturas del canvas y de una ejecución exitosa | Carpeta `/capturas` (sección 15) |
+| Capturas del canvas y de una ejecución exitosa | Carpeta [`capturas/`](capturas/), con las imágenes a la vista en la sección 15 |
 | Devolución PE4, punto 1: concurrencia y rate limiting | Sección 10 |
 | Devolución PE4, punto 2: costos separados y umbral | Sección 11 |
 | Devolución PE4, punto 3: micro-cierre vs. escalado | Secciones 8 y 12.2 |
@@ -547,15 +547,53 @@ Las capturas de cada sección están recortadas a la zona relevante, una por det
 
 | Archivo | Qué muestra |
 |---|---|
-| `capturas/01-canvas-completo.png` | Vista general del workflow con las 7 notas de sección (reordenadas para que ninguna se superponga) |
-| `capturas/02-entrada-y-limite.png` | Webhook, validación y límite por número |
-| `capturas/03-carga-de-reels.png` | Switch por tipo, clasificación, validación y Sheets |
-| `capturas/04-agente-y-herramientas.png` | Agente con modelo, memoria, herramientas y parser |
-| `capturas/05-salidas-y-errores.png` | Switch de decisión, mensajes fijos y Escalados |
-| `capturas/06-ingesta.png` | Ingesta del manual al Vector Store y registro de errores no controlados (Error Trigger) |
-| `capturas/07-ejecucion-exitosa.png` | Ejecución exitosa real en producción: la recarga diaria de las 06:00 del 08/12/2026 corrió sola (ejecución 46, 3,9 s), con el workflow publicado |
-| `capturas/08-output-agente.png` | Salida del agente en una consulta real (ejecución 43, 1,8 s): decision, respuesta y motivo |
-| `capturas/09-fila-escalados.png` | Fila que el flujo escribió en la pestaña Escalados (ejecución 26, decisión `escalar`), vista desde la salida del nodo de Google Sheets |
+| [01-canvas-completo.png](capturas/01-canvas-completo.png) | Vista general del workflow con las 7 notas de sección (reordenadas para que ninguna se superponga) |
+| [02-entrada-y-limite.png](capturas/02-entrada-y-limite.png) | Webhook, validación y límite por número |
+| [03-carga-de-reels.png](capturas/03-carga-de-reels.png) | Switch por tipo, clasificación, validación y Sheets |
+| [04-agente-y-herramientas.png](capturas/04-agente-y-herramientas.png) | Agente con modelo, memoria, herramientas y parser |
+| [05-salidas-y-errores.png](capturas/05-salidas-y-errores.png) | Switch de decisión, mensajes fijos y Escalados |
+| [06-ingesta.png](capturas/06-ingesta.png) | Ingesta del manual al Vector Store y registro de errores no controlados (Error Trigger) |
+| [07-ejecucion-exitosa.png](capturas/07-ejecucion-exitosa.png) | Ejecución exitosa real en producción: la recarga diaria de las 06:00 del 08/12/2026 corrió sola (ejecución 46, 3,9 s), con el workflow publicado |
+| [08-output-agente.png](capturas/08-output-agente.png) | Salida del agente en una consulta real (ejecución 43, 1,8 s): decision, respuesta y motivo |
+| [09-fila-escalados.png](capturas/09-fila-escalados.png) | Fila que el flujo escribió en la pestaña Escalados (ejecución 26, decisión `escalar`), vista desde la salida del nodo de Google Sheets |
+
+### Vista previa
+
+**01.** Vista general del workflow con las 7 notas de sección (reordenadas para que ninguna se superponga)
+
+![Vista general del workflow con las 7 notas de sección (reordenadas para que ninguna se superponga)](capturas/01-canvas-completo.png)
+
+**02.** Webhook, validación y límite por número
+
+![Webhook, validación y límite por número](capturas/02-entrada-y-limite.png)
+
+**03.** Switch por tipo, clasificación, validación y Sheets
+
+![Switch por tipo, clasificación, validación y Sheets](capturas/03-carga-de-reels.png)
+
+**04.** Agente con modelo, memoria, herramientas y parser
+
+![Agente con modelo, memoria, herramientas y parser](capturas/04-agente-y-herramientas.png)
+
+**05.** Switch de decisión, mensajes fijos y Escalados
+
+![Switch de decisión, mensajes fijos y Escalados](capturas/05-salidas-y-errores.png)
+
+**06.** Ingesta del manual al Vector Store y registro de errores no controlados (Error Trigger)
+
+![Ingesta del manual al Vector Store y registro de errores no controlados (Error Trigger)](capturas/06-ingesta.png)
+
+**07.** Ejecución exitosa real en producción: la recarga diaria de las 06:00 del 08/12/2026 corrió sola (ejecución 46, 3,9 s), con el workflow publicado
+
+![Ejecución exitosa real en producción: la recarga diaria de las 06:00 del 08/12/2026 corrió sola (ejecución 46, 3,9 s), con el workflow publicado](capturas/07-ejecucion-exitosa.png)
+
+**08.** Salida del agente en una consulta real (ejecución 43, 1,8 s): decision, respuesta y motivo
+
+![Salida del agente en una consulta real (ejecución 43, 1,8 s): decision, respuesta y motivo](capturas/08-output-agente.png)
+
+**09.** Fila que el flujo escribió en la pestaña Escalados (ejecución 26, decisión `escalar`), vista desde la salida del nodo de Google Sheets
+
+![Fila que el flujo escribió en la pestaña Escalados (ejecución 26, decisión escalar), vista desde la salida del nodo de Google Sheets](capturas/09-fila-escalados.png)
 
 ---
 
